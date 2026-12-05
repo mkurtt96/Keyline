@@ -4,8 +4,8 @@ namespace KeyLine;
 
 public static class SettingsExternalLinks
 {
-    public const string LicenseUrl = "https://github.com/Iompaeqe/KeyLine-code/tree/1.8?tab=GPL-3.0-1-ov-file";
-    public const string FeedbackUrl = "https://github.com/Iompaeqe/KeyLine/issues/new";
+    public const string LicenseUrl = "https://github.com/mkurtt96/KeyLine/blob/main/LICENSE";
+    public const string FeedbackUrl = "https://github.com/mkurtt96/KeyLine/issues/new";
 
     public static void Open(string url)
     {

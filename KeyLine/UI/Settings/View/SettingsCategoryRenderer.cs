@@ -232,7 +232,7 @@ public sealed class SettingsCategoryRenderer
         _ui.AddDescription("KeyLine");
         _ui.AddDescription($"Version: {_actions.CurrentVersionText}");
         _ui.AddLicenseLink();
-        _ui.AddDescription("Copyright © 2026 Iompaeqe(Iompa).");
+        _ui.AddDescription("Copyright © 2026 Metehan Goksel Kurtulan.");
 
         AddUpdateCheckButton();
         _ui.AddSpacer(90);

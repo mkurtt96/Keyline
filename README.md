@@ -13,7 +13,7 @@ Create macros visually, arrange actions on timelines, assign shortcuts, and run 
 
 ## Download
 
-Download the latest version from the [Releases](https://github.com/Iompaeqe/KeyLine/releases) page.
+Download the latest version from the [Releases](https://github.com/mkurtt96/KeyLine/releases) page.
 
 KeyLine is distributed as a portable Windows executable.  
 No installation is required.
@@ -234,5 +234,5 @@ Possible future improvements include:
 
 KeyLine is licensed under the **GNU General Public License v3.0**.
 
-See the full license here: [GNU General Public License v3.0](https://github.com/Iompaeqe/KeyLine-code/tree/1.8?tab=GPL-3.0-1-ov-file)
+See the full license here: [GNU General Public License v3.0](https://github.com/mkurtt96/KeyLine/blob/main/LICENSE)
 

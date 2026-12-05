@@ -10,8 +10,8 @@ namespace KeyLine;
 
 internal sealed class SettingsUpdateService
 {
-    private const string GitHubLatestReleaseApi = "https://api.github.com/repos/Iompaeqe/KeyLine/releases/latest";
-    private const string GitHubReleasesPage = "https://github.com/Iompaeqe/KeyLine/releases";
+    private const string GitHubLatestReleaseApi = "https://api.github.com/repos/mkurtt96/KeyLine/releases/latest";
+    private const string GitHubReleasesPage = "https://github.com/mkurtt96/KeyLine/releases";
 
     private Task<UpdateCheckResult>? _updateCheckTask;
 
